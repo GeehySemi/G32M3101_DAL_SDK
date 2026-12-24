@@ -84,7 +84,7 @@ class G32M3101x8(CoreSightTarget):
             algo=FLASH_ALGO),
         RamRegion(start=0x2000_0000, length=0x4000)
         )
-    
+
     def __init__(self, session):
         super().__init__(session, self.MEMORY_MAP)
         self._svd_location = SVDFile.from_builtin("G32M3101.svd")

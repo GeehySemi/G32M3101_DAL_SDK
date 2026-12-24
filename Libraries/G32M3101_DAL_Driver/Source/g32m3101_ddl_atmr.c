@@ -361,6 +361,7 @@ ErrorStatus DDL_ATMR_BDT_Init(ATMR_TypeDef *ATMRx, DDL_ATMR_BDT_InitTypeDef *TMR
   the OSSI State, the dead time value and the Automatic Output Enable Bit */
 
   /* Set the BDT bits */
+  CLEAR_BIT(TMRx->BDT, ATMR_BDT_BRKEN);
   MODIFY_REG(tmpbdtr, ATMR_BDT_DTS, TMR_BDTInitStruct->DeadTime);
   MODIFY_REG(tmpbdtr, ATMR_BDT_LOCKCFG, TMR_BDTInitStruct->LockLevel);
   MODIFY_REG(tmpbdtr, ATMR_BDT_IMOS, TMR_BDTInitStruct->OSSIState);
