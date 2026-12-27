@@ -22,3 +22,12 @@ This SDK is governed by the original Geehy Semiconductor Software License Agreem
 ## Source
 
 [Geehy official software development tools](https://global.geehy.com/design/software)
+
+## SDK version history
+
+| Version | Source tree | Repository snapshot |
+| --- | --- | --- |
+| V1.0.6 | [Browse](https://github.com/GeehySemi/G32M3101_DAL_SDK/tree/9c291d18671c5dbd730b2f1ba404286af52952d0) | [Download ZIP](https://github.com/GeehySemi/G32M3101_DAL_SDK/archive/9c291d18671c5dbd730b2f1ba404286af52952d0.zip) |
+| V1.0.5 | [Browse](https://github.com/GeehySemi/G32M3101_DAL_SDK/tree/66417c9341615d4f8aea0ec12090bc75de8dc526) | [Download ZIP](https://github.com/GeehySemi/G32M3101_DAL_SDK/archive/66417c9341615d4f8aea0ec12090bc75de8dc526.zip) |
+
+These ZIP files contain GitHub source snapshots. For the original vendor package and its checksum, see Package information above.
